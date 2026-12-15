@@ -36,10 +36,12 @@ Full field regridding to Swiss LV95 and HTML rendered output
 **Full field retrieval**:
 * [Full field](https://github.com/MeteoSwiss/nwp-fdb-polytope-demo/blob/main/examples/Polytope/full_field.ipynb) and [HTML rendered output](https://htmlpreview.github.io/?https://raw.githubusercontent.com/MeteoSwiss/nwp-fdb-polytope-demo/main/examples/snapshots/full_field.html)
 
-### Earthkit onboarding
-The following notebook illustrates the core functionalities of earthkit using MeteoSwiss' data.
+**Earthkit utilities**
+
+The following notebooks illustrate the core functionalities of earthkit using MeteoSwiss' data.
 
 * [earthkit onboarding](https://github.com/MeteoSwiss/nwp-fdb-polytope-demo/blob/main/examples/earthkit/earthkit_onboarding_meteoswiss.ipynb)
+* [extrapolate below surface](https://github.com/MeteoSwiss/nwp-fdb-polytope-demo/blob/main/examples/Polytope/extrapolate_below_surface.ipynb) and [HTML rendered output](https://htmlpreview.github.io/?https://raw.githubusercontent.com/MeteoSwiss/nwp-fdb-polytope-demo/main/examples/snapshots/extrapolate_below_surface.html)
 
 
 
@@ -59,7 +61,7 @@ If you would like to develop Python examples outside of the Juypter notebooks, s
 Ctrl-Shift P -> 'Notebook: Select Notebook Kernel' -> 'Select Another Kernel' -> 'Jupyter Kernel' -> 'Polytope demo'
 > [!TIP]
 > * The python extension of VScode should not be in [restricted](https://stackoverflow.com/questions/64723778/visual-studio-code-using-the-microsoft-python-extension-cannot-execute-code) mode.
-> 
+>
 > * You might need to reload the window Ctrl-Shit P -> 'Developer: Reload Window' in order to let VSCode recognize the newly installed kernel.
 
 ### Option 2: Python setup for Polytope
